@@ -1,0 +1,81 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #f0f0f0;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+/* Style for the input section starts here */
+.input-section {
+    background-color: #1e1e1e;
+    padding: 25px;
+    border-radius: 10px;
+    width: 300px;
+    margin: 0 auto 30px auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.input-section label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    text-align: left;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.input-section input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.input-section button {
+    padding: 10px 15px;
+    background-color: #0077ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+.input-section button:hover {
+    background-color: #005fcc;
+}
+/* Style for the input section ends here */
+
+/* Style for the table starts here */
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 4px solid black;
+    box-shadow: 0 8px 20px rgba(0.5, 255, 255, 0.5);
+}
+
+td {
+    border: 1px solid #444;
+    padding: 10px 15px;
+    color: #ffffff;
+}
+/* Style for the table ends here */
+
+/* Style for the footer starts here */
+footer {
+    margin-top: 30px;
+    color: #888;
+}
+/* Style for the footer ends here */
